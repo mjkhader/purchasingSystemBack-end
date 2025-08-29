@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "kFJz/tNn5qt9AA063owwQNsVuKWz5wE42oC+gMB2+uA=",
+  "Source": "PurchasingSystemAPI",
+  "BasePath": "_content/PurchasingSystemAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
