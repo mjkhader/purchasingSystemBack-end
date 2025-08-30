@@ -8028,11 +8028,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\khader\\Desktop\\C# beg\\PurchasingSystemAPI\\PurchasingSystemAPI\\PurchasingSystemAPI.csproj",
+      "projectUniqueName": "C:\\Users\\khader\\Desktop\\PurchasingSystem\\PurchasingSystemAPI\\PurchasingSystemAPI\\PurchasingSystemAPI.csproj",
       "projectName": "PurchasingSystemAPI",
-      "projectPath": "C:\\Users\\khader\\Desktop\\C# beg\\PurchasingSystemAPI\\PurchasingSystemAPI\\PurchasingSystemAPI.csproj",
+      "projectPath": "C:\\Users\\khader\\Desktop\\PurchasingSystem\\PurchasingSystemAPI\\PurchasingSystemAPI\\PurchasingSystemAPI.csproj",
       "packagesPath": "C:\\Users\\khader\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\khader\\Desktop\\C# beg\\PurchasingSystemAPI\\PurchasingSystemAPI\\obj\\",
+      "outputPath": "C:\\Users\\khader\\Desktop\\PurchasingSystem\\PurchasingSystemAPI\\PurchasingSystemAPI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
